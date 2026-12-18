@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+lora-*/
+merged/
+*.gguf
+.wandb/
+runs/

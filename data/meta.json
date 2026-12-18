@@ -1,0 +1,41 @@
+{
+ "sessions": 203,
+ "sessions_used": 13,
+ "turns_seen": 285,
+ "samples": 52,
+ "samples_multi": 11,
+ "skipped": 233,
+ "dbs": [
+  "/home/eduardodlima/.hermes/state.db",
+  "/home/eduardodlima/.hermes/profiles/atomic/state.db",
+  "/home/eduardodlima/.hermes/profiles/professorconcursosrs/state.db",
+  "/home/eduardodlima/.hermes/profiles/treejsagent/state.db"
+ ],
+ "synthetic": 24,
+ "train_samples": 75,
+ "val_samples": 1,
+ "train_bytes": 2614237,
+ "val_bytes": 30045,
+ "tools": [
+  "execute_code",
+  "patch",
+  "read_file",
+  "search_files",
+  "terminal",
+  "write_file",
+  "tool_search",
+  "tool_describe",
+  "tool_call"
+ ],
+ "system_prompt_chars": 11700,
+ "allowed_tools": [
+  "execute_code",
+  "patch",
+  "read_file",
+  "search_files",
+  "terminal",
+  "write_file"
+ ],
+ "max_tool_chars": 4000,
+ "repeat_multi": 1
+}
